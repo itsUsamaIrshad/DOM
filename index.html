@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>58 to 68</title>
+</head>
+<body>
+    <h1>DOM</h1>
+    <hr>
+    <div id="paragraph" style="border: 1px solid black;" >
+    <p id="para1" class="abc" >This is a paragraph</p>
+    <p id="para2" >This is 2nd paragraph</p>
+    <p class="abc" >This is 3rd paragraph</p>
+    </div>
+<br>
+    <div id="moreparagraph"style="border: 1px solid black;">
+<p> I am a paragraph</p>
+<p id="p2" > I'm a Paragraph</p>
+<p> I am a paragraph</p>
+    </div>
+ 
+<div id="abc">
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    /////////////////  tag name or class name sai aik html collection ati hai 
+    //jis mai array hoti hai agr aik sai zada element hai to or hm phr element ko get or loop chla skty hai
+    var element = document.getElementById('para1')
+    console.log(element)
+    element = document.getElementById('para1').innerHTML
+    console.log(element)
+   //  element = document.getElementById('para1').innerHTML="abc"
+
+     element = document.getElementsByTagName('p')
+    console.log(element)
+    element = document.getElementsByClassName('abc')
+    console.log(element)
+   // element[0].style.color="red"
+   element[0].className="red"
+
+////////// element create
+var newparagraph = document.createElement('p');
+var newtxt=document.createTextNode('Hello!')
+console.log(newtxt)
+
+newparagraph.appendChild(newtxt)
+console.log(newparagraph)
+
+newparagraph.setAttribute("class","regular")
+newparagraph.className+=" red"
+document.getElementById("abc").appendChild(newparagraph)
+console.log(newparagraph)
+
+var image=document.createElement('img')
+console.log(image)
+image.setAttribute("src","/f2.png")
+document.getElementById("abc").appendChild(image)
+
+
+</script>
+
+<style>
+    .red
+    {
+        color: red  ;
+    }
+    #abc
+    {
+        border: 2px solid black;
+        margin: 10px auto;
+        padding: 20px;
+        text-align: center;
+        max-width: 800px;
+    }
+
+</style>
+
+</body>
+</html>
